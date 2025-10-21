@@ -1,0 +1,25 @@
+name: card_organizer
+description: Card Organizer App — SQLite + Images (assets version)
+publish_to: "none"
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  sqflite: ^2.3.0
+  path: ^1.8.3
+  path_provider: ^2.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/hearts/
+    - assets/images/spades/
+    - assets/images/diamonds/
+    - assets/images/clubs/
